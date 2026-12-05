@@ -37,6 +37,6 @@ GameState
 
 ## 立即遊玩
 
-[直接線上遊玩](https://jeffrey125056.github.io/1411462024/)：免建置、免後端的 React 前端投資策略遊戲。React、Tailwind CSS、Chart.js 與 Lucide Icons 由 CDN 載入。
+[立即遊玩](https://jeffrey125056.github.io/1411462024/)
 
 此網站由 GitHub Pages 自動部署；第一次部署前，請在儲存庫的 **Settings → Pages** 將來源設為 **GitHub Actions**。
