@@ -1,0 +1,47 @@
+:root {
+  color-scheme: dark;
+  font-family: "DM Sans", "Noto Sans TC", sans-serif;
+  background: #090e17;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; background: #090e17; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: #090e17; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+.panel {
+  border: 1px solid rgba(51, 65, 85, .62);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(17, 26, 40, .97), rgba(13, 20, 32, .98));
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .13);
+}
+.eyebrow {
+  color: #74839a;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+.chart-wrap { height: 320px; position: relative; }
+.radar-wrap { height: 320px; position: relative; }
+canvas { max-width: 100%; }
+input[type="range"] { height: 4px; cursor: pointer; }
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button { appearance: none; margin: 0; }
+input[type="number"] { appearance: textfield; }
+::selection { color: #07110f; background: #5eead4; }
+::-webkit-scrollbar { width: 7px; height: 7px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { border-radius: 8px; background: #263447; }
+::-webkit-scrollbar-thumb:hover { background: #3c5068; }
+[data-lucide] { flex: none; }
+
+@media (max-width: 640px) {
+  .chart-wrap { height: 260px; }
+  .radar-wrap { height: 280px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
