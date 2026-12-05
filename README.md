@@ -34,3 +34,7 @@ GameState
 ## 執行與資料
 
 無需安裝套件或啟動伺服器。所有行情都是瀏覽器端隨機生成的虛構資料，遊戲進度只存在本機 `LocalStorage`；使用 CDN 需要網路連線。
+
+## 立即遊玩
+
+[開啟投資策略遊戲](./index.html)：免建置、免後端的 React 前端投資策略遊戲。直接以瀏覽器開啟 `index.html` 即可遊玩；React、Tailwind CSS、Chart.js 與 Lucide Icons 由 CDN 載入。
